@@ -3,7 +3,6 @@
 
 https://stackoverflow.com/questions/20041216/wildfly-change-management-realms-password 
 
-
 accepted
 Passwords by default are stored in
 
@@ -17,3 +16,4 @@ Aller dans le dossier installation de netbean -> etc -> netbean.conf
 Remplacer le chemin existant avec le nouveau
             exemple : _netbeans_jdkhome="C:\Program Files\Java\jdk1.8.0_144"_
 
+Lien : https://www.youtube.com/watch?v=JUgmoqSnk6M
